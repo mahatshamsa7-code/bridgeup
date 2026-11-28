@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BridgeUp: from skilled to hired</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>BridgeUp</h1>
+    <p>Match your skills to local returnships, fellowships and mentors. No local experience required.</p>
+  </div>
+  <div class="who">
+    <label for="who">Signed in as</label>
+    <select id="who"></select>
+    <button id="newBtn" class="ghost">Create profile</button>
+  </div>
+</header>
+<section id="profile"></section>
+<nav id="tabs">
+  <button data-t="matches" class="on">Opportunities</button>
+  <button data-t="mentors">Mentors</button>
+  <button data-t="progress">My progress</button>
+  <button data-t="impact">Impact and gaps</button>
+</nav>
+<main id="view"></main>
+<dialog id="dlg">
+  <form id="form" method="dialog">
+    <h2>Create your profile</h2>
+    <label>Full name<input name="name" required></label>
+    <label>Country of origin<input name="country" required></label>
+    <label>Previous profession and years<input name="profession" placeholder="e.g. Accountant, 7 yrs" required></label>
+    <label>Skills, separated by commas<input name="skills" placeholder="Excel, SQL, Reporting" required></label>
+    <label>Languages, separated by commas<input name="languages" required></label>
+    <label>Target role<input name="target" required></label>
+    <div class="row"><button type="button" id="cancel" class="ghost">Cancel</button><button>Save profile</button></div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

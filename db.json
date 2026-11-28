@@ -1,0 +1,22 @@
+{
+  "candidates": [
+    {"id":1,"name":"Amina Yusuf","country":"Somalia","profession":"Civil engineer, 6 yrs","skills":["AutoCAD","Project management","Structural analysis","Excel"],"languages":["Somali","Arabic","English"],"target":"Project coordinator"},
+    {"id":2,"name":"Samir Haddad","country":"Syria","profession":"Software developer, 8 yrs","skills":["JavaScript","React","SQL","Git","Node.js"],"languages":["Arabic","English"],"target":"Frontend developer"},
+    {"id":3,"name":"Grace Nyiramana","country":"Rwanda/DRC","profession":"Nurse and health data clerk, 5 yrs","skills":["Data entry","Excel","Patient care","Reporting"],"languages":["French","Kinyarwanda","English"],"target":"Data analyst"}
+  ],
+  "opportunities": [
+    {"id":1,"title":"Remote Frontend Returnship","org":"Nairobi Tech Hub","type":"Returnship","mode":"Remote","weeks":12,"stipend":"USD 600/mo","skills":["JavaScript","React","Git","CSS"]},
+    {"id":2,"title":"Project Coordination Fellowship","org":"BuildEast Contractors","type":"Fellowship","mode":"On-site, Kampala","weeks":16,"stipend":"USD 450/mo","skills":["Project management","Excel","AutoCAD","Reporting"]},
+    {"id":3,"title":"Junior Data Analyst Placement","org":"AfriHealth Analytics","type":"Paid placement","mode":"Hybrid, Nairobi","weeks":24,"stipend":"USD 700/mo","skills":["Excel","SQL","Reporting","Data entry"]},
+    {"id":4,"title":"Backend Developer Returnship","org":"PayBridge Africa","type":"Returnship","mode":"Remote","weeks":12,"stipend":"USD 650/mo","skills":["Node.js","SQL","Git","APIs"]},
+    {"id":5,"title":"Community Health Data Fellow","org":"Open Clinics Network","type":"Fellowship","mode":"Remote","weeks":20,"stipend":"USD 400/mo","skills":["Patient care","Data entry","Reporting","Excel"]}
+  ],
+  "mentors": [
+    {"id":1,"name":"Wanjiru Kamau","role":"Engineering Manager","org":"Nairobi Tech Hub","expertise":["JavaScript","React","Git","Career coaching"],"availability":"2 sessions/month"},
+    {"id":2,"name":"David Okello","role":"Senior Project Manager","org":"BuildEast Contractors","expertise":["Project management","AutoCAD","Excel","Reporting"],"availability":"1 session/week"},
+    {"id":3,"name":"Dr. Fatuma Ali","role":"Health Data Lead","org":"AfriHealth Analytics","expertise":["SQL","Reporting","Excel","Patient care"],"availability":"2 sessions/month"},
+    {"id":4,"name":"Peter Mwangi","role":"Backend Lead","org":"PayBridge Africa","expertise":["Node.js","SQL","APIs","Git"],"availability":"1 session/week"}
+  ],
+  "applications": [],
+  "mentorRequests": []
+}

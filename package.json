@@ -1,0 +1,11 @@
+{
+  "name": "bridgeup",
+  "version": "1.0.0",
+  "description": "BridgeUp: skills-based returnship and mentor matching for skilled refugees (ILO Mini-Hackathon, Track 3)",
+  "scripts": {
+    "start": "json-server --watch db.json --static ./public --port 3000"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
